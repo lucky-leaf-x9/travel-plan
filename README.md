@@ -1,6 +1,8 @@
 # AI Travel Planner
 
-AI Travel Planner app built with Next.js 15, Tailwind CSS, Prisma, Open AI, and Clerk. Features include user sign-up, sign-in, generating travel plans, viewing all travel plans, and deleting trips. Open to contributions during development.
+AI Travel Planner app built with Next.js 15, Tailwind CSS, Prisma, Open AI, and Clerk.
+Features include user sign-up, sign-in, generating travel plans, viewing all travel plans, and deleting trips.
+Open to contributions during development.
 
 ## Getting Started
 
